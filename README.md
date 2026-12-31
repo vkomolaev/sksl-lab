@@ -34,7 +34,7 @@ Highlighting, completion, Skia errors, uniform checks and `Tools | Check Skia Su
 
 ## Requirements
 
-- Android Studio, WebStorm or IntelliJ IDEA 2026.2 or newer. Rider is not supported. Tested on macOS (Apple Silicon); not yet tested on Windows and Linux.
+- Android Studio, WebStorm or IntelliJ IDEA 2026.2 or newer. Rider is not supported. Tested on macOS (Apple Silicon) and Windows 10 (x64); not yet tested on Linux.
 - In WebStorm and IntelliJ IDEA 2026.3: the bundled **Compose UI** plugin enabled, because it contains Skia.
 - In Android Studio: the **JetBrains Marketplace Licensing** plugin for the preview.
 
