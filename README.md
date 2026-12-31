@@ -26,13 +26,13 @@ Highlighting, completion, Skia errors, uniform checks and `Tools | Check Skia Su
 <details>
 <summary>See more screenshots</summary>
 
-![The original card on the left and the glass shader on the right of the divider](screenshots/2-before-after.png)
+![The original card on the left and the glass shader on the right of the divider](screenshots/3-before-after.png)
 
-![Copied setFloatUniform and setColorUniform calls in the Kotlin code](screenshots/3-copy-uniforms.png)
+![Copied setFloatUniform and setColorUniform calls in the Kotlin code](screenshots/4-copy-uniforms.png)
 
-![An animated silk shader from a TSX file in the preview](screenshots/4-react-native-skia.png)
+![An animated silk shader from a TSX file in the preview](screenshots/2-react-native-skia.png)
 
-![A Skia error in a Kotlin string and a misspelled uniform name, listed in the Problems panel](screenshots/5-errors-and-uniforms.png)
+![A Skia error in a Kotlin string and a misspelled uniform name, each with its message](screenshots/5-errors-and-uniforms.png)
 
 </details>
 

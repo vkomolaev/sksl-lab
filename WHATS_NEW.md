@@ -14,25 +14,25 @@ Uniforms become sliders and color pickers. You can pause time, restart it and re
 
 It works inside TypeScript strings too:
 
-![An animated silk shader from a TSX file in the preview](screenshots/4-react-native-skia.png)
+![An animated silk shader from a TSX file in the preview](screenshots/2-react-native-skia.png)
 
 ### A sample card or your own image
 
 A `uniform shader` input shows a sample UI card. Click **Choose image…** to use a PNG, JPEG or WebP of up to 20 MB. **Before / After** compares the result with the source picture.
 
-![The original card on the left and the glass shader on the right of the divider](screenshots/2-before-after.png)
+![The original card on the left and the glass shader on the right of the divider](screenshots/3-before-after.png)
 
 ### Copy Uniforms
 
 Copy the values you picked as Kotlin or React Native Skia code.
 
-![Copied setFloatUniform and setColorUniform calls in the Kotlin code](screenshots/3-copy-uniforms.png)
+![Copied setFloatUniform and setColorUniform calls in the Kotlin code](screenshots/4-copy-uniforms.png)
 
 ### Free error and uniform checks
 
 Skia marks errors in the editor, and SkSL Lab warns when the code next to the shader misses a uniform or passes the wrong number of values. This works without a license.
 
-![A Skia error in a Kotlin string and a misspelled uniform name, listed in the Problems panel](screenshots/5-errors-and-uniforms.png)
+![A Skia error in a Kotlin string and a misspelled uniform name, each with its message](screenshots/5-errors-and-uniforms.png)
 
 ---
 
