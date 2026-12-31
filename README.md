@@ -6,7 +6,7 @@ Highlighting, completion, Skia errors, uniform checks and `Tools | Check Skia Su
 
 **Coming soon to JetBrains Marketplace.**
 
-![A glass lens shader over the sample UI card, with sliders for its uniforms](screenshots/1-preview-sample-card.png)
+![A liquid glass shader over a dark UI card, next to its Kotlin code](screenshots/1-kotlin-live-preview.png)
 
 *Click ▶ next to `main`, then change the code or move the sliders: the picture follows.*
 
@@ -26,9 +26,13 @@ Highlighting, completion, Skia errors, uniform checks and `Tools | Check Skia Su
 <details>
 <summary>See more screenshots</summary>
 
-![An animated shader from a TSX file in the preview](screenshots/2-preview-in-tsx.png)
+![The original card on the left and the glass shader on the right of the divider](screenshots/2-before-after.png)
 
-![An unknown name in a shader and a missing uniform in a TSX file](screenshots/3-errors-and-uniforms.png)
+![Copied setFloatUniform and setColorUniform calls in the Kotlin code](screenshots/3-copy-uniforms.png)
+
+![An animated silk shader from a TSX file in the preview](screenshots/4-react-native-skia.png)
+
+![A Skia error in a Kotlin string and a misspelled uniform name, listed in the Problems panel](screenshots/5-errors-and-uniforms.png)
 
 </details>
 
@@ -41,8 +45,9 @@ Highlighting, completion, Skia errors, uniform checks and `Tools | Check Skia Su
 ## Getting started
 
 1. Install SkSL Lab in **Settings | Plugins** and restart the IDE if it asks.
-2. Run **Tools | Check Skia Support** to see whether Skia compiles and draws in your IDE. This works without a license.
-3. Open a file with a shader, for example this one:
+2. Run **Tools | Check Skia Support** to see whether the preview works in your IDE. No license needed.
+3. Android Studio only: install **JetBrains Marketplace Licensing** in **Settings | Plugins** and restart. Android Studio doesn't include it, and the trial needs it.
+4. Open a file with a shader, for example this one:
 
    ```kotlin
    val shader = RuntimeShader("""
@@ -56,7 +61,7 @@ Highlighting, completion, Skia errors, uniform checks and `Tools | Check Skia Su
    """)
    ```
 
-4. Click ▶ next to `main`. Without a license, the IDE opens its activation window: start the free 7-day trial or activate your license.
+5. Click ▶ next to `main`. The first time, the IDE offers the free 7-day trial; you can also activate a license there.
 
 ## FAQ
 
