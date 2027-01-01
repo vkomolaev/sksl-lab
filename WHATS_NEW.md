@@ -36,4 +36,4 @@ Skia marks errors in the editor, and SkSL Lab warns when the code next to the sh
 
 ---
 
-[Report a problem or suggest an idea](https://github.com/vkomolaev/sksl-lab/issues/new/choose)
+[Watch the 28-second video](https://youtu.be/Kgwxv5IH6Q0) · [Report a problem or suggest an idea](https://github.com/vkomolaev/sksl-lab/issues/new/choose)

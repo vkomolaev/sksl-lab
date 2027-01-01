@@ -47,7 +47,7 @@ Highlighting, completion, Skia errors, uniform checks and `Tools | Check Skia Su
 1. Install SkSL Lab in **Settings | Plugins** and restart the IDE if it asks.
 2. Run **Tools | Check Skia Support** to see whether the preview works in your IDE. No license needed.
 3. Android Studio only: install **JetBrains Marketplace Licensing** in **Settings | Plugins** and restart. Android Studio doesn't include it, and the trial needs it.
-4. Open a file with a shader, for example this one:
+4. Open a file with a shader, for example this one. In Kotlin, for Jetpack Compose:
 
    ```kotlin
    val shader = RuntimeShader("""
@@ -59,6 +59,30 @@ Highlighting, completion, Skia errors, uniform checks and `Tools | Check Skia Su
            return half4(0.5 + 0.5 * wave, 1.0);
        }
    """)
+   ```
+
+   In TSX, for React Native Skia:
+
+   ```tsx
+   import { Canvas, Fill, Shader, Skia } from '@shopify/react-native-skia';
+
+   const effect = Skia.RuntimeEffect.Make(`
+     uniform float iTime;
+     uniform float2 iResolution;
+
+     half4 main(float2 p) {
+       half3 wave = half3(cos(iTime + p.xyx / iResolution.xyx * 6.0 + float3(0.0, 2.0, 4.0)));
+       return half4(0.5 + 0.5 * wave, 1.0);
+     }
+   `)!;
+
+   export const Waves = () => (
+     <Canvas style={{ width: 256, height: 256 }}>
+       <Fill>
+         <Shader source={effect} uniforms={{ iTime: 0, iResolution: [256, 256] }} />
+       </Fill>
+     </Canvas>
+   );
    ```
 
 5. Click ▶ next to `main`. The first time, the IDE offers the free 7-day trial; you can also activate a license there.
