@@ -4,11 +4,11 @@ See your AGSL or SkSL shader run while you write it, right next to your Kotlin o
 
 Highlighting, completion, Skia errors, uniform checks and `Tools | Check Skia Support` are free. The live preview requires a paid license, with a free 7-day trial.
 
-**Coming soon to JetBrains Marketplace.**
+**[Coming soon to JetBrains Marketplace](https://plugins.jetbrains.com/plugin/38078-sksl-lab)**
 
-![A liquid glass shader over a dark UI card, next to its Kotlin code](screenshots/1-kotlin-live-preview.png)
+[![A liquid glass shader over a dark UI card, next to its Kotlin code](screenshots/1-kotlin-live-preview.png)](https://youtu.be/Kgwxv5IH6Q0)
 
-*Click ▶ next to `main`, then change the code or move the sliders: the picture follows.*
+*Click ▶ next to `main`, then change the code or move the sliders: the picture follows. [Watch the 28-second video](https://youtu.be/Kgwxv5IH6Q0).*
 
 **[See what's in 1.0 with screenshots](WHATS_NEW.md)**
 
