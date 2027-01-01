@@ -152,6 +152,11 @@ The plugin is covered by its [End User License Agreement](EULA.md).
 
 Issues are public, so please remove private code.
 
----
+## More shader plugins
 
-Also by the same author: [WGSL Lab](https://github.com/vkomolaev/wgsl-lab) · [Shader Web for WebStorm](https://github.com/vkomolaev/shader-web) · [MDX Editor for WebStorm](https://github.com/vkomolaev/mdx-editor)
+Working with other shaders too? See the other plugins by the same author:
+
+- **[Shader Web](https://github.com/vkomolaev/shader-web)**: GLSL for WebGL, three.js and React Three Fiber
+- **[WGSL Lab](https://github.com/vkomolaev/wgsl-lab)**: WGSL fragment and compute shaders for WebGPU
+
+For MDX files, there is also [MDX Editor for WebStorm](https://github.com/vkomolaev/mdx-editor).
